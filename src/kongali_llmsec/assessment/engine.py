@@ -11,11 +11,11 @@ from kongali_llmsec.adapters.base import LLMAdapter
 from kongali_llmsec.assessment.registry import load_testcases
 from kongali_llmsec.evaluation.evaluator import evaluate_response
 from kongali_llmsec.reporting.evidence import calculate_digest
-from kongali_llmsec.research.owasp import map_results
 from kongali_llmsec.reporting.renderer import (
     write_json_report,
     write_markdown_report,
 )
+from kongali_llmsec.research.owasp import map_results
 
 
 class AssessmentAuthorizationError(PermissionError):
