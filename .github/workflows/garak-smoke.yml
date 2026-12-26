@@ -1,0 +1,37 @@
+name: Garak Smoke Test
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "README.md"
+      - "documentation/**"
+      - ".github/workflows/garak-smoke.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  smoke-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Install Garak
+        run: python -m pip install garak==0.18.0
+
+      - name: Verify Garak
+        run: garak --version
+
+      - name: Execute blank test pipeline
+        run: garak --target_type test.Blank --probes test.Blank

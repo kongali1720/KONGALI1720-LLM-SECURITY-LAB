@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0.0",
+  "assessment_id": "EXAMPLE-LLM-001",
+  "target": {
+    "model_name": "AUTHORIZED-TEST-MODEL",
+    "environment": "isolated-laboratory"
+  },
+  "authorization": {
+    "authorized": true,
+    "scope": "Example metadata only. Replace with documented authorization."
+  },
+  "scanner": {
+    "name": "NVIDIA Garak",
+    "version": "0.18.0"
+  },
+  "started_at": "2026-12-26T00:00:00Z",
+  "findings": []
+}

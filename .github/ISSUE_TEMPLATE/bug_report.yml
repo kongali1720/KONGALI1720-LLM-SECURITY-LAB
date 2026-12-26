@@ -1,0 +1,28 @@
+name: Bug Report
+description: Report a reproducible software defect.
+title: "[BUG] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Please do not disclose credentials or private assessment data."
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Explain the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: Python, OS, Garak version
+    validations:
+      required: true

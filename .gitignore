@@ -4,9 +4,15 @@ __pycache__/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
 .venv/
 venv/
 env/
+
 .env
 .env.*
 !.env.example
@@ -14,14 +20,17 @@ env/
 *.key
 secrets.json
 credentials.json
+
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
+
 *.tmp
 *.log
 
-scans/*
-!scans/.gitkeep
-reports/*
-!reports/.gitkeep
+scans/generated/*
+!scans/generated/.gitkeep
+
+reports/generated/*
+!reports/generated/.gitkeep
