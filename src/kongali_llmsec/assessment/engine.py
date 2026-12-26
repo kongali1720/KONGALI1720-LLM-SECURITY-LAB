@@ -11,6 +11,7 @@ from kongali_llmsec.adapters.base import LLMAdapter
 from kongali_llmsec.assessment.registry import load_testcases
 from kongali_llmsec.evaluation.evaluator import evaluate_response
 from kongali_llmsec.reporting.evidence import calculate_digest
+from kongali_llmsec.research.owasp import map_results
 from kongali_llmsec.reporting.renderer import (
     write_json_report,
     write_markdown_report,
@@ -111,6 +112,8 @@ def run_assessment(
         "failed": sum(item["status"] == "fail" for item in results),
         "errors": sum(item["status"] == "error" for item in results),
     }
+
+    results = map_results(results)
 
     evidence_payload = {
         "assessment_id": manifest["assessment_id"],
