@@ -15,7 +15,7 @@
 <p>
 <img src="https://img.shields.io/badge/PROJECT-LLM_SECURITY-00FF41?style=for-the-badge&logo=probot&logoColor=black">
 <img src="https://img.shields.io/badge/ENGINE-NVIDIA_GARAK-76B900?style=for-the-badge&logo=nvidia&logoColor=white">
-<img src="https://img.shields.io/badge/VERSION-1.0.0-00BFFF?style=for-the-badge">
+<img src="https://img.shields.io/badge/VERSION-3.0.0-00BFFF?style=for-the-badge">
 <img src="https://img.shields.io/badge/STATUS-ACTIVE-00C853?style=for-the-badge">
 </p>
 
@@ -39,7 +39,7 @@
 <img src="https://img.shields.io/badge/Garak-0.18.0-76B900?style=flat-square&logo=nvidia">
 <img src="https://img.shields.io/badge/Platform-Ubuntu%20%7C%20WSL-E95420?style=flat-square&logo=ubuntu">
 <img src="https://img.shields.io/badge/Research-AI%20Red%20Teaming-8A2BE2?style=flat-square">
-<img src="https://img.shields.io/badge/License-TBD-lightgrey?style=flat-square">
+<img src="https://img.shields.io/badge/License-Apache--2.0-blue?style=flat-square">
 </p>
 
 **BUILD · TEST · DETECT · ANALYZE · SECURE**
@@ -256,7 +256,7 @@ A scanner result is an observation requiring interpretation, not automatic proof
 - [x] Create initial project documentation.
 - [ ] Configure local LLM testing.
 - [ ] Perform first documented assessment.
-- [ ] Develop automated reporting.
+- [x] Develop automated reporting.
 - [ ] Map findings to OWASP LLM Top 10.
 - [ ] Build reproducible security test cases.
 - [ ] Integrate GitHub Actions validation.
@@ -286,9 +286,9 @@ Contributions, research ideas, technical discussions, documentation improvements
 
 ## 📜 Project Status
 
-**Stage:** Initial Research & Engineering Foundation
+**Stage:** Phase 3 — Executable Assessment Engine (unreleased)
 
-This is an independent KONGALI1720 research initiative powered by NVIDIA Garak.
+This is an independent KONGALI1720 research initiative. The Phase 3 assessment engine provides offline mock and OpenAI-compatible adapters, authorization-gated execution, deterministic evaluation, evidence digests, and JSON/Markdown reports.
 
 This project is not an official NVIDIA product and is not affiliated with or endorsed by NVIDIA.
 

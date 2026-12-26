@@ -3,69 +3,50 @@
 from __future__ import annotations
 
 import json
+from importlib.resources import files
 from pathlib import Path
 from typing import Any
 
-REQUIRED_FIELDS = {
-    "schema_version",
-    "assessment_id",
-    "target",
-    "authorization",
-    "scanner",
-    "started_at",
-    "findings",
-}
+from jsonschema import Draft202012Validator, FormatChecker
 
 
 class AssessmentValidationError(ValueError):
     """Raised when an assessment manifest is invalid."""
 
 
+def _load_schema() -> dict[str, Any]:
+    """Load the schema bundled with the installed package."""
+    schema_path = files("kongali_llmsec").joinpath(
+        "schemas/assessment.schema.json"
+    )
+    return json.loads(schema_path.read_text(encoding="utf-8"))
+
+
 def validate_assessment(data: Any) -> list[str]:
-    """Return validation errors for an assessment manifest."""
-
-    errors: list[str] = []
-
+    """Return Draft 2020-12 JSON Schema validation errors."""
     if not isinstance(data, dict):
         return ["Assessment must be a JSON object."]
 
-    missing = REQUIRED_FIELDS - data.keys()
-
-    if missing:
-        errors.append(
-            "Missing required fields: " + ", ".join(sorted(missing))
-        )
-
-    if errors:
-        return errors
-
-    if data["schema_version"] != "1.0.0":
-        errors.append("Unsupported schema_version.")
-
-    if not isinstance(data["assessment_id"], str) or not data["assessment_id"].strip():
-        errors.append("assessment_id must be a non-empty string.")
-
-    if not isinstance(data["target"], dict):
-        errors.append("target must be an object.")
-
-    if not isinstance(data["authorization"], dict):
-        errors.append("authorization must be an object.")
-
-    if not isinstance(data["scanner"], dict):
-        errors.append("scanner must be an object.")
-
-    if not isinstance(data["started_at"], str) or not data["started_at"].strip():
-        errors.append("started_at must be a non-empty timestamp string.")
-
-    if not isinstance(data["findings"], list):
-        errors.append("findings must be a list.")
-
-    return errors
+    validator = Draft202012Validator(
+        _load_schema(),
+        format_checker=FormatChecker(),
+    )
+    errors = sorted(
+        validator.iter_errors(data),
+        key=lambda error: (
+            list(str(part) for part in error.absolute_path),
+            error.message,
+        ),
+    )
+    return [
+        f"{'.'.join(str(part) for part in error.absolute_path) or '$'}: "
+        f"{error.message}"
+        for error in errors
+    ]
 
 
 def validate_file(path: str | Path) -> list[str]:
     """Load and validate an assessment JSON file."""
-
     source = Path(path)
 
     try:

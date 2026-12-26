@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   quality:
-    name: Python Quality & Tests
+    name: Python Quality, Tests & Build
     runs-on: ubuntu-latest
 
     strategy:
@@ -44,8 +44,17 @@ jobs:
       - name: Ruff
         run: python -m ruff check src tests
 
-      - name: Pytest
-        run: python -m pytest -q
+      - name: Pytest with coverage report
+        run: python -m pytest --cov=kongali_llmsec --cov-report=term-missing -q
 
       - name: Bandit
         run: python -m bandit -q -r src
+
+      - name: Dependency audit
+        run: python -m pip_audit
+
+      - name: Build distributions
+        run: python -m build
+
+      - name: Check distributions
+        run: python -m twine check dist/*
