@@ -319,3 +319,25 @@ to open-source work.
 **KONGALI1720 — Open Source Ecosystem**
 
 </div>
+
+---
+
+## Phase 2 — Technical Documentation
+
+The Phase 2 technical blueprint documents the architecture,
+assessment execution lifecycle, LLM threat model, evidence pipeline,
+and secure CI/CD design.
+
+Start here: [Technical Documentation Index](documentation/TECHNICAL-DOCUMENTATION-INDEX.md)
+
+### Architecture
+- [Master Technical Architecture](documentation/architecture/MASTER-TECHNICAL-ARCHITECTURE.md)
+- [Evidence Data Pipeline](documentation/architecture/EVIDENCE-DATA-PIPELINE.md)
+
+### Security
+- [Prompt Injection Threat Flow](documentation/security/PROMPT-INJECTION-THREAT-FLOW.md)
+- [Threat Model and DFD](documentation/security/THREAT-MODEL-DFD.md)
+
+### Research and Operations
+- [LLM Red-Team Execution Flow](documentation/research/LLM-RED-TEAM-EXECUTION-FLOW.md)
+- [CI/CD Security Pipeline](documentation/operations/CI-CD-SECURITY-PIPELINE.md)
