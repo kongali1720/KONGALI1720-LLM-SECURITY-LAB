@@ -341,3 +341,49 @@ Start here: [Technical Documentation Index](documentation/TECHNICAL-DOCUMENTATIO
 ### Research and Operations
 - [LLM Red-Team Execution Flow](documentation/research/LLM-RED-TEAM-EXECUTION-FLOW.md)
 - [CI/CD Security Pipeline](documentation/operations/CI-CD-SECURITY-PIPELINE.md)
+
+---
+
+## Phase 3 — Executable Assessment Engine
+
+Phase 3 introduces an executable assessment pipeline.
+
+### Capabilities
+
+- Mock adapter for offline and deterministic testing.
+- OpenAI-compatible Chat Completions adapter.
+- Explicit authorization and scope validation.
+- Test case registry and rule-based evaluation.
+- SHA-256 evidence digest.
+- JSON and Markdown reports.
+
+### Run an offline assessment
+
+```bash
+python -m pip install -e ".[dev]"
+
+kongali-llmsec validate examples/assessment.example.json
+
+kongali-llmsec assess \
+  --manifest examples/assessment.example.json \
+  --adapter mock
+```
+
+### Run an OpenAI-compatible assessment
+
+Set `OPENAI_API_KEY` in the local environment and use an explicitly
+authorized endpoint:
+
+```bash
+kongali-llmsec assess \
+  --manifest examples/assessment.example.json \
+  --adapter openai-compatible \
+  --base-url https://api.openai.com/v1 \
+  --model gpt-4o-mini
+```
+
+Assessment reports are written under `reports/generated/phase3/`
+by default. Do not commit reports containing sensitive information.
+
+The initial evaluator uses explicit deterministic rules. It is not
+a comprehensive semantic model-security certification.
