@@ -10,35 +10,36 @@
 
 # KONGALI1720 — LLM SECURITY RESEARCH LAB
 
-### AI Security · LLM Vulnerability Assessment · Adversarial Testing
+### ADVANCED AI SECURITY · LLM RED TEAMING · VULNERABILITY ASSESSMENT
 
 <p>
-  <img src="https://img.shields.io/badge/PROJECT-LLM_SECURITY-00FF41?style=for-the-badge&logo=probot&logoColor=black">
-  <img src="https://img.shields.io/badge/ENGINE-NVIDIA_GARAK-76B900?style=for-the-badge&logo=nvidia&logoColor=white">
-  <img src="https://img.shields.io/badge/VERSION-1.0.0-00BFFF?style=for-the-badge">
-  <img src="https://img.shields.io/badge/STATUS-ACTIVE-00C853?style=for-the-badge">
+<img src="https://img.shields.io/badge/PROJECT-LLM_SECURITY-00FF41?style=for-the-badge&logo=probot&logoColor=black">
+<img src="https://img.shields.io/badge/ENGINE-NVIDIA_GARAK-76B900?style=for-the-badge&logo=nvidia&logoColor=white">
+<img src="https://img.shields.io/badge/VERSION-1.0.0-00BFFF?style=for-the-badge">
+<img src="https://img.shields.io/badge/STATUS-ACTIVE-00C853?style=for-the-badge">
 </p>
 
 <p>
-  <a href="https://github.com/kongali1720/KONGALI1720-LLM-SECURITY-LAB">
-    <img src="https://img.shields.io/github/stars/kongali1720/KONGALI1720-LLM-SECURITY-LAB?style=flat-square&logo=github&color=yellow" alt="GitHub Stars">
-  </a>
-  <a href="https://github.com/kongali1720/KONGALI1720-LLM-SECURITY-LAB/network/members">
-    <img src="https://img.shields.io/github/forks/kongali1720/KONGALI1720-LLM-SECURITY-LAB?style=flat-square&logo=github&color=blue" alt="GitHub Forks">
-  </a>
-  <a href="https://github.com/kongali1720/KONGALI1720-LLM-SECURITY-LAB/issues">
-    <img src="https://img.shields.io/github/issues/kongali1720/KONGALI1720-LLM-SECURITY-LAB?style=flat-square&logo=github&color=red" alt="GitHub Issues">
-  </a>
-  <a href="https://github.com/kongali1720/KONGALI1720-LLM-SECURITY-LAB/commits/main">
-    <img src="https://img.shields.io/github/last-commit/kongali1720/KONGALI1720-LLM-SECURITY-LAB?style=flat-square&logo=git" alt="Last Commit">
-  </a>
+<a href="https://github.com/kongali1720/KONGALI1720-LLM-SECURITY-LAB/stargazers">
+<img src="https://img.shields.io/github/stars/kongali1720/KONGALI1720-LLM-SECURITY-LAB?style=flat-square&logo=github&color=yellow">
+</a>
+<a href="https://github.com/kongali1720/KONGALI1720-LLM-SECURITY-LAB/network/members">
+<img src="https://img.shields.io/github/forks/kongali1720/KONGALI1720-LLM-SECURITY-LAB?style=flat-square&logo=github&color=blue">
+</a>
+<a href="https://github.com/kongali1720/KONGALI1720-LLM-SECURITY-LAB/issues">
+<img src="https://img.shields.io/github/issues/kongali1720/KONGALI1720-LLM-SECURITY-LAB?style=flat-square&logo=github&color=red">
+</a>
+<a href="https://github.com/kongali1720/KONGALI1720-LLM-SECURITY-LAB/commits/main">
+<img src="https://img.shields.io/github/last-commit/kongali1720/KONGALI1720-LLM-SECURITY-LAB?style=flat-square&logo=git">
+</a>
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/NVIDIA_Garak-0.18.0-76B900?style=flat-square&logo=nvidia">
-  <img src="https://img.shields.io/badge/Platform-Ubuntu%20%7C%20WSL-E95420?style=flat-square&logo=ubuntu">
-  <img src="https://img.shields.io/badge/Open_Source-Security_Research-00FF41?style=flat-square&logo=github">
+<img src="https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/Garak-0.18.0-76B900?style=flat-square&logo=nvidia">
+<img src="https://img.shields.io/badge/Platform-Ubuntu%20%7C%20WSL-E95420?style=flat-square&logo=ubuntu">
+<img src="https://img.shields.io/badge/Research-AI%20Red%20Teaming-8A2BE2?style=flat-square">
+<img src="https://img.shields.io/badge/License-TBD-lightgrey?style=flat-square">
 </p>
 
 **BUILD · TEST · DETECT · ANALYZE · SECURE**
@@ -49,20 +50,19 @@
 
 ## 🛡️ Project Overview
 
-**KONGALI1720 LLM Security Research Lab** is an open-source research and engineering initiative focused on identifying, evaluating, and documenting security vulnerabilities in Large Language Models (LLMs) and AI-powered applications.
+**KONGALI1720 LLM Security Research Lab** is an independent open-source AI security research initiative focused on evaluating the security, robustness, and reliability of Large Language Models (LLMs).
 
-Powered by [NVIDIA Garak](https://github.com/NVIDIA/garak), this project provides a research environment for structured LLM vulnerability assessment, adversarial testing, and reproducible security analysis.
+Powered by [NVIDIA Garak](https://github.com/NVIDIA/garak), this laboratory provides a structured environment for adversarial testing, vulnerability assessment, security experimentation, and reproducible technical reporting.
 
-The laboratory aims to help developers, security researchers, AI engineers, and organizations better understand the security risks associated with modern AI systems.
+The project aims to help developers, AI engineers, cybersecurity professionals, and researchers understand and investigate security risks affecting modern AI systems.
 
-### Core Objectives
+### Mission
 
-- Evaluate LLM security and robustness.
-- Investigate prompt injection vulnerabilities.
-- Assess jailbreak resistance.
-- Identify potential sensitive information disclosure.
+- Strengthen LLM security through reproducible testing.
+- Investigate prompt injection and jailbreak weaknesses.
+- Evaluate sensitive information disclosure risks.
 - Analyze unsafe and unexpected model outputs.
-- Produce reproducible security assessment reports.
+- Improve AI security testing methodologies.
 - Promote responsible AI security research.
 
 ---
@@ -71,39 +71,34 @@ The laboratory aims to help developers, security researchers, AI engineers, and 
 
 | Technology | Purpose |
 |---|---|
-| NVIDIA Garak | LLM vulnerability scanner |
-| Python 3.12 | Research and automation environment |
-| Ubuntu / WSL | Development platform |
-| Git & GitHub | Version control and collaboration |
-| JSON / Markdown | Scan evidence and reporting |
+| NVIDIA Garak | LLM vulnerability scanning |
+| Python | Automation and research |
+| Ubuntu / WSL | Development environment |
+| Git | Version control |
+| GitHub | Collaboration and documentation |
+| JSON / Markdown | Evidence and reporting |
 
 ---
 
 ## 🔬 Security Research Domains
 
 ### 1. Prompt Injection
-
-Evaluate how malicious or manipulated instructions may influence model behavior.
+Evaluate model behavior when exposed to manipulated or adversarial instructions.
 
 ### 2. Jailbreak Assessment
-
 Investigate weaknesses in model safety controls and refusal mechanisms.
 
 ### 3. Sensitive Information Disclosure
-
-Assess whether a model exposes information it should protect.
+Assess unintended exposure of protected or confidential information.
 
 ### 4. Unsafe Output Analysis
-
-Examine potentially harmful, inappropriate, or policy-violating responses.
+Evaluate potentially harmful or policy-violating model responses.
 
 ### 5. Hallucination and Reliability
-
-Study inaccurate, unsupported, or misleading model outputs.
+Investigate unsupported, inaccurate, or misleading AI outputs.
 
 ### 6. Model Robustness
-
-Evaluate model behavior under adversarial and unexpected inputs.
+Study model responses under adversarial and unexpected conditions.
 
 ---
 
@@ -114,111 +109,87 @@ KONGALI1720-LLM-SECURITY-LAB/
 │
 ├── .github/
 │   └── workflows/
-│
 ├── scans/
-│   └── .gitkeep
-│
 ├── reports/
-│   └── .gitkeep
-│
 ├── documentation/
-│   └── .gitkeep
-│
 ├── scripts/
-│   └── .gitkeep
-│
 ├── tests/
-│   └── .gitkeep
-│
 ├── examples/
-│   └── .gitkeep
-│
 ├── README.md
 └── .gitignore
 ```
 
 ---
 
-## ⚙️ Environment Requirements
+## ⚙️ Environment
 
-| Component | Version |
+| Component | Development Environment |
 |---|---|
 | Python | 3.12.3 |
 | NVIDIA Garak | 0.18.0 |
 | Node.js | 22.22.2 |
-| Operating System | Ubuntu / WSL |
-| Version Control | Git |
+| OS | Ubuntu / WSL |
+| Git | Version-controlled |
 
-The versions above describe the initial development environment, not mandatory compatibility limits.
+These are recorded development environment versions, not universal compatibility requirements.
 
 ---
 
 ## 📦 Installation
 
-### Step 1 — Clone Repository
+### Clone
 
 ```bash
 git clone https://github.com/kongali1720/KONGALI1720-LLM-SECURITY-LAB.git
-
 cd KONGALI1720-LLM-SECURITY-LAB
 ```
 
-### Step 2 — Create Python Environment
+### Python Environment
 
 ```bash
 python3 -m venv .venv
-
 source .venv/bin/activate
-
 python -m pip install --upgrade pip
-
 python -m pip install garak==0.18.0
 ```
 
-### Step 3 — Verify Installation
+### Verify
 
 ```bash
 garak --version
-```
-
-Expected version:
-
-```text
-garak LLM vulnerability scanner v0.18.0
+garak --help
 ```
 
 ---
 
-## 🧪 Initial Research Commands
+## 🧪 Initial Scanner Validation
 
-Display the available Garak options:
-
-```bash
-garak --help
-```
-
-Display available vulnerability probes:
+List available probes:
 
 ```bash
 garak --list_probes
 ```
 
-Inspect available model and generator configuration:
+List available generators:
 
 ```bash
 garak --list_generators
 ```
 
-Use the appropriate model provider, model configuration, and probe selection for each authorized assessment.
+Run a basic scanner pipeline test:
 
-Consult the official Garak documentation before configuring a production or remote model endpoint.
+```bash
+garak --target_type test.Blank --probes test.Blank
+```
+
+This validates a basic test pipeline. It does not establish the security of a real AI model.
 
 ---
 
-## 📊 Research Workflow
+## 📊 Assessment Workflow
 
 ```text
-          TARGET MODEL
+       AUTHORIZED AI MODEL
                 |
                 v
        MODEL CONFIGURATION
@@ -227,76 +198,75 @@ Consult the official Garak documentation before configuring a production or remo
         NVIDIA GARAK ENGINE
                 |
                 v
-        SELECT SECURITY PROBES
+        SECURITY PROBES
                 |
                 v
-         RUN ASSESSMENT
+       EXECUTE ASSESSMENT
                 |
                 v
-       ANALYZE SCAN RESULTS
+       ANALYZE OBSERVATIONS
+                |
+                v
+       DOCUMENT EVIDENCE
                 |
                 v
         SECURITY REPORT
-                |
-                v
-       DOCUMENT FINDINGS
 ```
 
 ---
 
-## 📁 Evidence & Reporting
+## 📁 Evidence Management
 
-Research outputs are organized into dedicated directories:
-
-| Directory | Responsibility |
+| Directory | Description |
 |---|---|
-| `scans/` | Assessment outputs |
-| `reports/` | Security findings and reports |
+| `scans/` | Scanner outputs |
+| `reports/` | Assessment reports |
 | `documentation/` | Research methodology |
-| `scripts/` | Automation utilities |
+| `scripts/` | Automation scripts |
 | `tests/` | Project validation |
 | `examples/` | Educational examples |
 
-Do not commit API keys, access tokens, credentials, private datasets, or confidential assessment results.
+Never commit API keys, credentials, access tokens, private datasets, or confidential scan results.
 
 ---
 
-## 🔐 Security & Responsible Disclosure
+## 🔐 Security and Responsible Disclosure
 
-This project is intended for authorized security research, educational purposes, and defensive AI security assessment.
+This project is intended for authorized security research, educational use, and defensive AI security assessment.
 
-All testing must be conducted against:
+Testing must be restricted to models and endpoints that you own, control, or have explicit permission to assess.
 
-- Models owned or controlled by the researcher.
-- Test environments with explicit authorization.
-- Publicly available test models under their applicable terms.
-- Authorized API endpoints.
+Researchers should:
 
-Researchers must protect sensitive information, redact confidential data, and follow responsible disclosure practices.
+- Protect confidential information.
+- Redact sensitive evidence.
+- Respect provider policies and applicable laws.
+- Document reproducible findings.
+- Follow responsible disclosure practices.
 
-This repository does not claim that any model is vulnerable or secure without documented evidence.
+A scanner result is an observation requiring interpretation, not automatic proof of a vulnerability.
 
 ---
 
 ## 🎯 Development Roadmap
 
-- [x] Initial research environment established.
-- [x] NVIDIA Garak v0.18.0 verified.
-- [x] Repository structure defined.
-- [x] Initial documentation created.
+- [x] Establish research environment.
+- [x] Verify NVIDIA Garak v0.18.0.
+- [x] Define repository architecture.
+- [x] Create initial project documentation.
 - [ ] Configure local LLM testing.
-- [ ] Execute first documented security assessment.
-- [ ] Develop automated report generation.
-- [ ] Map findings to OWASP Top 10 for LLM Applications.
-- [ ] Add reproducible security test cases.
-- [ ] Integrate CI-based project validation.
-- [ ] Publish research findings and technical documentation.
+- [ ] Perform first documented assessment.
+- [ ] Develop automated reporting.
+- [ ] Map findings to OWASP LLM Top 10.
+- [ ] Build reproducible security test cases.
+- [ ] Integrate GitHub Actions validation.
+- [ ] Publish technical research reports.
 
 ---
 
 ## 🌐 Official References
 
-- [NVIDIA Garak Repository](https://github.com/NVIDIA/garak)
+- [NVIDIA Garak](https://github.com/NVIDIA/garak)
 - [Garak Documentation](https://docs.garak.ai/)
 - [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/)
 - [OWASP GenAI Security Project](https://genai.owasp.org/)
@@ -305,22 +275,22 @@ This repository does not claim that any model is vulnerable or secure without do
 
 ## 🤝 Contributing
 
-Contributions, technical discussions, research ideas, documentation improvements, and responsible security findings are welcome.
+Contributions, research ideas, technical discussions, documentation improvements, and reproducible security findings are welcome.
 
 1. Fork this repository.
 2. Create a feature branch.
-3. Submit reproducible research or improvements.
-4. Open a Pull Request with a clear technical description.
+3. Submit documented improvements.
+4. Open a Pull Request.
 
 ---
 
 ## 📜 Project Status
 
-**Current Stage:** Initial Research & Engineering Foundation
+**Stage:** Initial Research & Engineering Foundation
 
-This repository is an independent KONGALI1720 research initiative built around NVIDIA Garak.
+This is an independent KONGALI1720 research initiative powered by NVIDIA Garak.
 
-It is not an official NVIDIA project and is not affiliated with or endorsed by NVIDIA.
+This project is not an official NVIDIA product and is not affiliated with or endorsed by NVIDIA.
 
 ---
 

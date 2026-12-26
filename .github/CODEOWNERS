@@ -1,0 +1,7 @@
+# Repository ownership
+* @kongali1720
+
+# Security-sensitive configuration
+/.github/ @kongali1720
+/schemas/ @kongali1720
+/src/ @kongali1720
