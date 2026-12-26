@@ -250,6 +250,10 @@ A scanner result is an observation requiring interpretation, not automatic proof
 
 ## 🎯 Development Roadmap
 
+The checklist below reflects the repository's current implementation status.
+Completed items are checked only where the corresponding capability or
+validation is already present in the repository.
+
 - [x] Establish research environment.
 - [x] Verify NVIDIA Garak v0.18.0.
 - [x] Define repository architecture.
@@ -259,8 +263,20 @@ A scanner result is an observation requiring interpretation, not automatic proof
 - [x] Develop automated reporting.
 - [ ] Map findings to OWASP LLM Top 10.
 - [ ] Build reproducible security test cases.
-- [ ] Integrate GitHub Actions validation.
+- [x] Integrate GitHub Actions validation.
 - [ ] Publish technical research reports.
+
+### Remaining work
+
+1. Configure and document a supported local LLM test target.
+2. Execute and publish the first documented assessment with sanitized evidence.
+3. Map validated findings to the applicable OWASP LLM Top 10 categories.
+4. Add reproducible security test cases and fixtures.
+5. Publish technical research reports with methodology, scope, limitations, and evidence.
+
+The completed GitHub Actions validation item refers to the repository's
+existing CI workflow and its successful CI run. It does not mean that every
+planned research activity or every security workflow is complete.
 
 ---
 
