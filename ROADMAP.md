@@ -7,17 +7,22 @@
 - [x] Security workflows
 - [x] Community contribution templates
 
-## Phase 2 — LLM Assessment
+## Phase 2 — LLM Assessment Engine
+- [x] Authorized model configuration and scope validation
+- [x] Offline deterministic mock adapter
+- [x] OpenAI-compatible Chat Completions adapter
+- [x] Assessment execution orchestration
+- [x] Deterministic test case evaluation
+- [x] JSON and Markdown report generation
 - [ ] Local model integration
-- [ ] Authorized model configuration
 - [ ] Garak result ingestion
-- [ ] Finding normalization
-- [ ] Assessment report generator
+- [ ] Finding normalization for Garak output
 
 ## Phase 3 — Research Platform
+- [x] Assessment evidence digest generation
+- [x] Reproducible offline test fixtures
 - [ ] OWASP LLM Top 10 mapping
-- [ ] Reproducible evaluation fixtures
-- [ ] Evidence integrity verification
+- [ ] Evidence integrity verification workflow
 - [ ] Risk scoring methodology
 - [ ] Comparative model assessment
 

@@ -15,12 +15,18 @@ def manifest():
     return {
         "schema_version": "1.0.0",
         "assessment_id": "PHASE3-TEST-001",
-        "target": {},
+        "target": {
+            "model_name": "mock-v1",
+            "environment": "isolated-test",
+        },
         "authorization": {
             "authorized": True,
             "scope": "Isolated local test environment.",
         },
-        "scanner": {},
+        "scanner": {
+            "name": "KONGALI1720 test scanner",
+            "version": "3.0.0",
+        },
         "started_at": "2026-12-26T00:00:00Z",
         "findings": [],
     }
@@ -85,5 +91,5 @@ def test_invalid_authorization_blocks_before_execution(tmp_path):
     manifest_path = tmp_path / "manifest.json"
     manifest_path.write_text(json.dumps(data), encoding="utf-8")
 
-    with pytest.raises(AssessmentAuthorizationError):
+    with pytest.raises(ValueError, match="authorization.authorized"):
         load_manifest(manifest_path)

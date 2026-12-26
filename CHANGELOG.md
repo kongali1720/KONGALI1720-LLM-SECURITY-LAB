@@ -1,18 +1,25 @@
-## 3.0.0 — Phase 3 Assessment Engine
-
-- Added adapter contract.
-- Added deterministic offline mock adapter.
-- Added OpenAI-compatible Chat Completions adapter.
-- Added authorization-gated assessment orchestration.
-- Added test case registry and deterministic evaluator.
-- Added SHA-256 evidence digest.
-- Added JSON and Markdown report generation.
-- Extended CLI with the `assess` command.
-- Added unit and integration-oriented test coverage.
-
 # Changelog
 
 All notable project changes are documented here.
+
+## [3.0.0] - Unreleased
+
+### Added
+- Adapter contract and deterministic offline mock adapter.
+- OpenAI-compatible Chat Completions adapter.
+- Authorization-gated assessment orchestration.
+- Test case registry and deterministic evaluator.
+- SHA-256 evidence digest.
+- JSON and Markdown report generation.
+- CLI assessment command.
+- Unit and integration-oriented test coverage.
+- Draft 2020-12 JSON Schema manifest validation.
+
+### Notes
+- This is an unreleased development version.
+- The evaluator uses explicit deterministic rules.
+- No comprehensive semantic model-security certification is claimed.
+- Garak result ingestion is not yet implemented.
 
 ## [2.0.0] - 2026-12-26
 
