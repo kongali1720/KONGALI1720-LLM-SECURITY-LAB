@@ -15,6 +15,7 @@ from kongali_llmsec.reporting.renderer import (
     write_json_report,
     write_markdown_report,
 )
+from kongali_llmsec.research.owasp import map_results
 
 
 class AssessmentAuthorizationError(PermissionError):
@@ -111,6 +112,8 @@ def run_assessment(
         "failed": sum(item["status"] == "fail" for item in results),
         "errors": sum(item["status"] == "error" for item in results),
     }
+
+    results = map_results(results)
 
     evidence_payload = {
         "assessment_id": manifest["assessment_id"],

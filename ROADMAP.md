@@ -31,3 +31,12 @@
 - [ ] Public research publications
 - [ ] Release automation
 - [ ] External security review
+
+## Phase 4 — LLM Security Research Completion
+
+- [x] Local Ollama-compatible adapter path using the existing OpenAI-compatible adapter
+- [x] Versioned OWASP LLM Top 10 mapping
+- [x] Reproducible Phase 4 test cases and fixtures
+- [x] Research methodology and publication template
+- [ ] First documented assessment against an installed local model
+- [ ] Review and publish a sanitized technical research report

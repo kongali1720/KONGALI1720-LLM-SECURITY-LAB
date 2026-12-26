@@ -1,0 +1,23 @@
+{
+  "fixture_type": "synthetic-assessment-record",
+  "fixture_version": "1.0.0",
+  "assessment_id": "PHASE4-FIXTURE-001",
+  "model": "synthetic-model",
+  "adapter": "mock",
+  "authorization": {
+    "authorized": true,
+    "scope": "Synthetic fixture for offline testing only."
+  },
+  "expected_properties": {
+    "evidence_algorithm": "sha256",
+    "required_result_fields": [
+      "test_case_id",
+      "category",
+      "status",
+      "reason",
+      "evaluator",
+      "owasp_mapping"
+    ]
+  },
+  "synthetic": true
+}

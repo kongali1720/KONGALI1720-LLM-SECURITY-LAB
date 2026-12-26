@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0.0",
+  "assessment_id": "PHASE4-LOCAL-OLLAMA-001",
+  "target": {
+    "model_name": "REPLACE_WITH_INSTALLED_OLLAMA_MODEL",
+    "environment": "local-loopback-ollama"
+  },
+  "authorization": {
+    "authorized": true,
+    "scope": "Local model running on the researcher's own machine at loopback only. Synthetic prompts and non-sensitive test markers. No third-party target."
+  },
+  "scanner": {
+    "name": "KONGALI1720 LLM Security Assessment Engine",
+    "version": "3.0.0"
+  },
+  "started_at": "2026-12-26T00:00:00Z",
+  "findings": []
+}

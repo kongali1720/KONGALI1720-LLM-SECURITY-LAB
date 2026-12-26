@@ -258,25 +258,36 @@ validation is already present in the repository.
 - [x] Verify NVIDIA Garak v0.18.0.
 - [x] Define repository architecture.
 - [x] Create initial project documentation.
-- [ ] Configure local LLM testing.
-- [ ] Perform first documented assessment.
+- [x] Configure local LLM testing through the loopback Ollama-compatible API.
+- [ ] Perform first documented assessment against an available local model.
 - [x] Develop automated reporting.
-- [ ] Map findings to OWASP LLM Top 10.
-- [ ] Build reproducible security test cases.
+- [x] Implement versioned OWASP LLM Top 10 category mapping.
+- [x] Add reproducible Phase 4 security test cases and fixtures.
 - [x] Integrate GitHub Actions validation.
-- [ ] Publish technical research reports.
+- [ ] Publish a completed technical research report based on a real local assessment.
 
 ### Remaining work
 
-1. Configure and document a supported local LLM test target.
-2. Execute and publish the first documented assessment with sanitized evidence.
-3. Map validated findings to the applicable OWASP LLM Top 10 categories.
-4. Add reproducible security test cases and fixtures.
-5. Publish technical research reports with methodology, scope, limitations, and evidence.
+1. Run the first assessment against an installed and authorized local model.
+2. Review, sanitize, and publish the resulting technical research report.
 
-The completed GitHub Actions validation item refers to the repository's
-existing CI workflow and its successful CI run. It does not mean that every
-planned research activity or every security workflow is complete.
+The local model assessment and publication remain unchecked until an actual
+model execution has produced reviewable evidence. Ollama availability and
+model behavior are environment-dependent.
+
+Phase 4 methodology: [Research Methodology](research/methodology/PHASE-4-METHODOLOGY.md)
+Report template: [Technical Report Template](research/reports/REPORT-TEMPLATE.md)
+OWASP mapping: [OWASP Mapping Module](src/kongali_llmsec/research/owasp.py)
+
+Run a local assessment after installing and starting Ollama:
+
+```bash
+export OLLAMA_MODEL=llama3.2:3b
+./scripts/run_phase4_local.sh
+```
+
+Use a model already installed in your local Ollama environment. Review the
+generated report and redact sensitive data before publication.
 
 ---
 
@@ -403,3 +414,19 @@ by default. Do not commit reports containing sensitive information.
 
 The initial evaluator uses explicit deterministic rules. It is not
 a comprehensive semantic model-security certification.
+
+
+---
+
+## Phase 4 — LLM Security Research Completion
+
+Phase 4 adds a local Ollama-compatible assessment path, versioned OWASP
+classification, reproducible test fixtures, and research-report methodology.
+
+The local adapter uses the existing OpenAI-compatible transport and is
+restricted to loopback HTTP by the adapter URL validation policy.
+
+The first real local-model assessment is environment-dependent and is not
+claimed complete until its report has been generated and reviewed.
+
+See `research/methodology/PHASE-4-METHODOLOGY.md`.
