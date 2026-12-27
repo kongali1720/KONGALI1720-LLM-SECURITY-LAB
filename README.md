@@ -15,7 +15,7 @@
 <p>
 <img src="https://img.shields.io/badge/PROJECT-LLM_SECURITY-00FF41?style=for-the-badge&logo=probot&logoColor=black">
 <img src="https://img.shields.io/badge/ENGINE-NVIDIA_GARAK-76B900?style=for-the-badge&logo=nvidia&logoColor=white">
-<img src="https://img.shields.io/badge/VERSION-3.0.0-00BFFF?style=for-the-badge">
+<img src="https://img.shields.io/badge/VERSION-3.0.0--alpha.1-00BFFF?style=for-the-badge">
 <img src="https://img.shields.io/badge/STATUS-ACTIVE-00C853?style=for-the-badge">
 </p>
 

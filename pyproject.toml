@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "kongali-llmsec"
-version = "3.0.0"
+version = "3.0.0a1"
 description = "LLM security research and assessment utilities powered by NVIDIA Garak"
 readme = "README.md"
 requires-python = ">=3.12"
