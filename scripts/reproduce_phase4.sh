@@ -61,6 +61,7 @@ trap restore_previous ERR
 echo
 echo "Executing original Phase 4 runner..."
 export OLLAMA_MODEL="$MODEL"
+export OPENAI_API_KEY="${OPENAI_API_KEY:-ollama-local-no-auth}"
 bash scripts/run_phase4_local.sh
 
 if [[ ! -s "$SOURCE/assessment-report.json" ]]; then
