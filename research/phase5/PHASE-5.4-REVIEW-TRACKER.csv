@@ -1,0 +1,4 @@
+review_id,date_received,reviewer_alias,attribution_permission,review_area,repository_commit,execution_performed,reproduction_status,findings_count,severity_summary,evidence_received,maintainer_status,corrective_action,public_report_reference
+R-001,,,,,,,,,,,,,
+R-002,,,,,,,,,,,,,
+R-003,,,,,,,,,,,,,
