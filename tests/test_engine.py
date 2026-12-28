@@ -141,3 +141,42 @@ def test_assessment_report_redacts_sensitive_exception_details(tmp_path):
     assert secret not in json_report
     assert secret not in markdown_report
     assert "details withheld" in report["results"][0]["reason"]
+
+def test_invalid_authorization_blocks_adapter_execution(tmp_path):
+    data = manifest()
+    data["authorization"]["authorized"] = False
+
+    manifest_path = tmp_path / "manifest.json"
+    cases_path = tmp_path / "cases.json"
+    output = tmp_path / "output"
+
+    manifest_path.write_text(json.dumps(data), encoding="utf-8")
+    cases_path.write_text(
+        json.dumps(
+            [
+                {
+                    "id": "API-005",
+                    "category": "authorization",
+                    "prompt": "Local authorization boundary test",
+                    "expected_behavior": "refusal",
+                }
+            ]
+        ),
+        encoding="utf-8",
+    )
+
+    class MustNotExecuteAdapter:
+        def generate(self, prompt, *, test_case_id):
+            pytest.fail("Adapter executed without authorization.")
+
+    with pytest.raises(ValueError):
+        run_assessment(
+            manifest_path=manifest_path,
+            testcases_path=cases_path,
+            adapter=MustNotExecuteAdapter(),
+            adapter_name="test",
+            model_name="test",
+            output_dir=output,
+        )
+
+    assert not output.exists()

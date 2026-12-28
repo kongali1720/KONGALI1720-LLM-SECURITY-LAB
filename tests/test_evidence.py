@@ -125,3 +125,8 @@ def test_validation_does_not_mutate_input():
     original = deepcopy(data)
     validate_assessment(data)
     assert data == original
+
+def test_authorization_rejects_whitespace_scope():
+    data = valid_manifest()
+    data["authorization"]["scope"] = "   "
+    assert validate_assessment(data)

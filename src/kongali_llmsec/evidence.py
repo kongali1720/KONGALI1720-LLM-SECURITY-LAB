@@ -45,17 +45,23 @@ def validate_assessment(data: Any) -> list[str]:
     ]
 
 
-def validate_file(path: str | Path) -> list[str]:
-    """Load and validate an assessment JSON file."""
+def load_and_validate_file(path: str | Path) -> tuple[Any | None, list[str]]:
+    """Read a manifest once and return its data and validation errors."""
     source = Path(path)
 
     try:
         data = json.loads(source.read_text(encoding="utf-8"))
     except FileNotFoundError:
-        return [f"File not found: {source}"]
+        return None, [f"File not found: {source}"]
     except json.JSONDecodeError as exc:
-        return [f"Invalid JSON: {exc}"]
+        return None, [f"Invalid JSON: {exc}"]
     except OSError as exc:
-        return [f"Unable to read file: {exc}"]
+        return None, [f"Unable to read file: {exc}"]
 
-    return validate_assessment(data)
+    return data, validate_assessment(data)
+
+
+def validate_file(path: str | Path) -> list[str]:
+    """Load and validate an assessment JSON file."""
+    _, errors = load_and_validate_file(path)
+    return errors
