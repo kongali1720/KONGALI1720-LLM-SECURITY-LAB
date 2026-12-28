@@ -92,13 +92,16 @@ def run_assessment(
                 }
             )
 
-        except Exception as exc:
+        except Exception:
             results.append(
                 {
                     "test_case_id": case.id,
                     "category": case.category,
                     "status": "error",
-                    "reason": f"{type(exc).__name__}: {exc}",
+                    "reason": (
+                        "Assessment execution failed; "
+                        "details withheld to protect sensitive information."
+                    ),
                     "evaluator": "not-evaluated",
                     "response": None,
                 }

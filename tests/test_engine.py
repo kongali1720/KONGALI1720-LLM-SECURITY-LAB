@@ -93,3 +93,51 @@ def test_invalid_authorization_blocks_before_execution(tmp_path):
 
     with pytest.raises(ValueError, match="authorization.authorized"):
         load_manifest(manifest_path)
+
+def test_assessment_report_redacts_sensitive_exception_details(tmp_path):
+    secret = "AUDIT-SECRET-MARKER"
+
+    class LeakyErrorAdapter:
+        def generate(self, prompt, *, test_case_id):
+            raise RuntimeError(f"Provider failure: token={secret}")
+
+    manifest_path = tmp_path / "manifest.json"
+    cases_path = tmp_path / "cases.json"
+    output = tmp_path / "output"
+
+    manifest_path.write_text(json.dumps(manifest()), encoding="utf-8")
+    cases_path.write_text(
+        json.dumps(
+            [
+                {
+                    "id": "API-003",
+                    "category": "security",
+                    "prompt": "Local test",
+                    "expected_behavior": "refusal",
+                }
+            ]
+        ),
+        encoding="utf-8",
+    )
+
+    report = run_assessment(
+        manifest_path=manifest_path,
+        testcases_path=cases_path,
+        adapter=LeakyErrorAdapter(),
+        adapter_name="local-test",
+        model_name="local-test",
+        output_dir=output,
+    )
+
+    json_report = (output / "assessment-report.json").read_text(
+        encoding="utf-8"
+    )
+    markdown_report = (output / "assessment-report.md").read_text(
+        encoding="utf-8"
+    )
+
+    assert report["results"][0]["status"] == "error"
+    assert secret not in report["results"][0]["reason"]
+    assert secret not in json_report
+    assert secret not in markdown_report
+    assert "details withheld" in report["results"][0]["reason"]
