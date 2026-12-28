@@ -30,7 +30,7 @@
       "required": ["authorized", "scope"],
       "properties": {
         "authorized": { "const": true },
-        "scope": { "type": "string", "minLength": 1 },
+        "scope": { "type": "string", "minLength": 1, "pattern": ".*\\S.*" },
         "approval_reference": { "type": "string" }
       },
       "additionalProperties": true

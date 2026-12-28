@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import json
 from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
@@ -10,6 +9,7 @@ from typing import Any
 from kongali_llmsec.adapters.base import LLMAdapter
 from kongali_llmsec.assessment.registry import load_testcases
 from kongali_llmsec.evaluation.evaluator import evaluate_response
+from kongali_llmsec.evidence import load_and_validate_file
 from kongali_llmsec.reporting.evidence import calculate_digest
 from kongali_llmsec.reporting.renderer import (
     write_json_report,
@@ -47,13 +47,13 @@ def validate_authorization(manifest: dict[str, Any]) -> None:
 
 
 def load_manifest(path: str | Path) -> dict[str, Any]:
-    from kongali_llmsec.evidence import validate_file
-
-    errors = validate_file(path)
+    data, errors = load_and_validate_file(path)
     if errors:
         raise ValueError("; ".join(errors))
 
-    data = json.loads(Path(path).read_text(encoding="utf-8"))
+    if not isinstance(data, dict):
+        raise ValueError("Assessment must be a JSON object.")
+
     validate_authorization(data)
     return data
 
