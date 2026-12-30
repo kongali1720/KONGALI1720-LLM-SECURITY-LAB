@@ -117,6 +117,17 @@ class OpenAICompatibleAdapter:
                         f"Model endpoint returned HTTP {response.status}."
                     )
 
+                content_length = response.headers.get("Content-Length")
+
+                if content_length is not None:
+                    try:
+                        if int(content_length) > MAX_RESPONSE_BYTES:
+                            raise LLMAdapterError(
+                                "Model response exceeds size limit."
+                            )
+                    except ValueError:
+                        pass
+
                 raw = response.read(MAX_RESPONSE_BYTES + 1)
 
                 if len(raw) > MAX_RESPONSE_BYTES:
